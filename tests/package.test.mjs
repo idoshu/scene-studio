@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {validate, sample, clipTime} from '../package.mjs';
+const base=()=>({version:1,id:'test',title:'Test',duration:5,scene:{objects:[{id:'cube',type:'box',size:[1,1,1]}],cameras:[{id:'front',label:'Front',position:[0,2,5],target:[0,0,0]}]},media:[],references:[]});
+test('accepts a new geometry scene',()=>assert.equal(validate(base()).id,'test'));
+test('rejects executable or unsupported scene types',()=>{const p=base();p.scene.objects[0].type='script';assert.throws(()=>validate(p));});
+test('rejects nonfinite duration and unsafe asset paths',()=>{const p=base();p.duration=-1;assert.throws(()=>validate(p));p.duration=5;p.media=[{id:'m',src:'javascript:alert(1)'}];assert.throws(()=>validate(p));});
+test('interpolates and clamps animation tracks',()=>{const k=[{time:0,value:[0,2,0]},{time:2,value:[4,4,0]}];assert.deepEqual(sample(k,1),[2,3,0]);assert.deepEqual(sample(k,9),[4,4,0]);});
+test('short clips hold final frame and offsets delay clips',()=>{assert.equal(clipTime(9,3,0),3);assert.equal(clipTime(1,3,2),0);assert.equal(clipTime(4,3,2),2);});
+test('rejects missing camera IDs and nontext labels',()=>{const p=base();delete p.scene.cameras[0].id;assert.throws(()=>validate(p));p.scene.cameras[0].id='front';p.scene.cameras[0].label={};assert.throws(()=>validate(p));});
+test('rejects duplicate media IDs to preserve single-track sound',()=>{const p=base();p.media=[{id:'same',src:'a.mp4'},{id:'same',src:'b.mp4'}];assert.throws(()=>validate(p));});
+test('rejects invalid collection shapes and geometry dimensions',()=>{const p=base();p.references={};assert.throws(()=>validate(p));p.references=[];p.scene.objects[0].size=[1];assert.throws(()=>validate(p));});

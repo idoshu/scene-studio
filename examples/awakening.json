@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "id": "awakening",
+  "title": "A quiet awakening",
+  "description": "House exterior \u2192 bedroom. Review the camera blockout, four generated takes, and the visual brief.",
+  "duration": 7.129333,
+  "scene": {
+    "builtin": "awakening"
+  },
+  "media": [
+    {
+      "id": "director",
+      "label": "Director \u00b7 3D render",
+      "src": "assets/director.mp4",
+      "role": "director",
+      "prompt": "Deterministic Three.js blockout render of the director camera. No video generation request.",
+      "settings": {
+        "fps": 24,
+        "duration": 7.129333
+      }
+    },
+    {
+      "id": "take-1",
+      "label": "Take 1 \u00b7 first pass",
+      "src": "assets/take-1.mp4",
+      "role": "generated",
+      "prompt": "Create an 8-second photorealistic live-action relationship-drama test in portrait 9:16, using the two original adult Korean characters below.\n\nREFERENCE ROLES\n@Image1 defines the woman's facial identity, skin detail, eyes and short dark bob.\n@Image2 defines the man's facial identity, skin detail, eyes and wavy black hair.\n@Image3 shows the SAME woman as @Image1 and defines her body proportions and wardrobe: sage overshirt over a cream T-shirt, dark jeans, white sneakers.\n@Image4 shows the SAME man as @Image2 and defines his body proportions and wardrobe: charcoal overshirt over a gray T-shirt, dark olive trousers, black sneakers.\nUse the face images as the primary identity references. Preserve these two distinct identities and their current clothes throughout.\n@Video1 is a simple Three.js blockout. Use it for the director's camera path, framing, cut, timing, scene structure and actor blocking. The warm peach foreground capsule is the woman; the blue background capsule is her boyfriend. Replace those placeholders with the mapped people. Their capsule colors are identification markers, not skin or clothing colors.\n\nSHOT 1 \u2014 beginning to approximately 2.6 seconds\nA low-angle exterior of a narrow gabled building. Follow the reference's lateral camera tracking and gentle approach. Preserve the silhouette, recessed window arrangement, roof pitch and chimney. Finish it with plausible realistic masonry, glass and roofing under soft daylight.\n\nSHOT 2 \u2014 approximately 2.6 to 7.2 seconds\nHard cut to the bedroom with exactly two adults reclining side by side on a double bed. Preserve the spatial layout, headboard, pillows and bedside tables from the reference. Use a modest contemporary bedroom, off-white walls, natural linen bedding and soft window daylight.\nThe woman occupies the nearer side of the bed, with her boyfriend farther from the camera in the background. Start near her lower body and follow the reference camera's tracking and rising move toward her upper body and face. Keep his head visible in the background as in the blockout. Both remain reclined, with subtle breathing; she slowly wakes and turns her head slightly toward him. Natural, restrained performance.\n\nApproximately 7.2 to 8 seconds: hold the final composition with subtle breathing.\n\nRender realistic human anatomy, fabric, skin texture, furniture and light. Preserve the reference composition while replacing its plain geometry with finished live-action visuals. Keep the existing outfits for this identity-and-camera test. The gray character-reference backdrops are not part of the scene.\nExactly one exterior shot and one bedroom shot; no additional people, montage, subtitles, logos, dialogue or music. No cartoon, mannequin or capsule appearance in the output.\n",
+      "settings": {
+        "source": "Existing generated output; original request settings not supplied."
+      }
+    },
+    {
+      "id": "take-2",
+      "label": "Take 2 \u00b7 refinement",
+      "src": "assets/take-2.mp4",
+      "role": "generated",
+      "prompt": "OVERVIEW\nA photorealistic live-action relationship-drama scene: the exterior of a narrow gabled house and a quiet morning bedroom with an adult Korean couple resting together. Natural, intimate, understated atmosphere.\n\nREFERENCE MAPPING\n@Image1 and @Image3 depict Character 1, the same Korean woman, age 26. @Image1 supplies her facial identity and short dark bob; @Image3 supplies her body proportions.\n@Image2 and @Image4 depict Character 2, the same Korean man, age 29, Character 1's boyfriend. @Image2 supplies his facial identity and wavy black hair; @Image4 supplies his body proportions.\nThere are exactly two characters. Preserve their distinct facial identities and hair. The images supply identity and proportions only; use the pajamas specified below instead of the clothes in those images. Their gray studio backgrounds are excluded from the scene.\n@Video1 is the Three.js blockout reference for this scene. Character 1 corresponds to its peach capsule. Character 2 corresponds to its blue capsule. The capsule colors identify the characters only. The finished scene consists of realistic people, architecture, furniture and materials.\n\nCHARACTER APPEARANCE AND WARDROBE\nCharacter 1 wears cream cotton pajamas: a relaxed long-sleeved button-front shirt with a soft collar and matching loose trousers. Her feet are bare. Her short bob is slightly tousled, her face natural, with realistic skin texture.\nCharacter 2 wears navy cotton pajamas: a relaxed long-sleeved button-front shirt with a soft collar and matching loose trousers. His feet are bare. His wavy black hair is slightly tousled, his face natural, with realistic skin texture.\nBoth pajama sets have matte cotton texture, soft seams and natural wrinkles. These outfits remain consistent throughout.\n\nEXTERIOR\nThe house has the building proportions, gable shape, chimney and recessed window arrangement visible in @Video1. Weathered pale-gray stone facade, dark window frames, clear reflective glass and charcoal slate roofing. Subtle variation in stone and mortar, realistic window recesses and roof edges. Pale overcast morning sky with soft natural daylight.\n\nBEDROOM\nA modest contemporary bedroom with warm off-white plaster walls. Use the bed and furniture arrangement visible in @Video1.\nA double bed with an oatmeal fabric padded headboard, an ivory fitted sheet, two ivory pillows and a light beige linen duvet. The pillows and mattress compress naturally beneath the two reclining characters. The duvet lies loosely over their feet and lower shins; their pajama-clad legs and upper bodies remain visible. Soft folds, fabric weave and believable contact shadows.\nCharacter 1 and Character 2 rest side by side, with their heads on separate pillows, in the positions of their corresponding blockout characters.\nLight-oak bedside tables on either side of the bed, each with a small unlit lamp and a cream fabric shade. Restrained furnishings and an uncluttered room.\nSoft morning daylight from a window outside the visible scene illuminates the bedding and faces. Warm neutral palette, gentle shadows, natural exposure and realistic skin tones. A quiet, sleepy mood.\n\nFINISH AND AUDIO\nPhotorealistic human anatomy, tactile cotton and linen, realistic stone, wood and upholstery. The finished image has the natural appearance of a live-action drama.\nNo text, subtitles, titles, logos or watermarks. Silent output: no dialogue, music or sound effects.\n",
+      "settings": {
+        "source": "Existing generated output; original request settings not supplied."
+      }
+    },
+    {
+      "id": "take-3",
+      "label": "Take 3 \u00b7 staging",
+      "src": "assets/take-3.mp4",
+      "role": "generated",
+      "prompt": "A natural live-action morning scene: a house exterior, then a Korean couple resting together in the bedroom.\n\n@Video1 provides the general composition.\n\nCHARACTER 1\n@Image1 and @Image3 depict the female lead. Use them for her identity and proportions. She wears cream cotton pajamas. Her short dark bob is slightly tousled from sleep. She looks sleepy and comfortable.\n\nCHARACTER 2\n@Image2 and @Image4 depict her boyfriend. Use them for his identity and proportions. He wears navy cotton pajamas. His wavy black hair is slightly tousled. He rests comfortably beside her.\n\nHOUSE\nThe house from @Image5, in soft morning daylight, with a simple paved approach and pale sky.\n\nBEDROOM\nThe bedroom, bed and furnishings from @Image6. The couple rests beneath a loosely draped duvet. Soft window light falls across the bed.\n\nQuiet, intimate atmosphere. Natural skin and fabric textures. No subtitles or music.\n",
+      "settings": {
+        "source": "Existing generated output; original request settings not supplied."
+      }
+    },
+    {
+      "id": "take-4",
+      "label": "Take 4 \u00b7 distinct sleeping poses",
+      "src": "assets/take-4.mp4",
+      "role": "generated",
+      "prompt": "A natural live-action morning scene: a house exterior, then a Korean couple resting together in the bedroom.\n\n@Video1 provides the room composition and framing. The characters' sleeping poses are described below.\n\nCHARACTER 1\n@Image1 and @Image3 depict the female lead. Use them for her identity and proportions. She wears cream cotton pajamas. Her short dark bob is slightly tousled from sleep. She sleeps on her side, knees slightly bent beneath the duvet, one hand resting loosely beside her cheek. Her shoulders rise and fall gently with her breathing.\n\nCHARACTER 2\n@Image2 and @Image4 depict her boyfriend. Use them for his identity and proportions. He wears navy cotton pajamas. His wavy black hair is slightly tousled. He sleeps partly turned toward her, one arm relaxed across the bedding. His face and hands are loose, with subtle breathing.\n\nHOUSE\nThe house from @Image5, in soft morning daylight, with a simple paved approach and pale sky.\n\nBEDROOM\nThe bedroom, bed and furnishings from @Image6. The couple rests beneath a loosely draped duvet. Soft window light falls across the bed.\n\nQuiet, intimate atmosphere. Natural skin and fabric textures. No subtitles or music.\n",
+      "settings": {
+        "source": "Existing generated output; original request settings not supplied."
+      }
+    }
+  ],
+  "references": [
+    {
+      "label": "House exterior",
+      "src": "assets/house.png"
+    },
+    {
+      "label": "Bedroom & bed",
+      "src": "assets/bedroom.png"
+    },
+    {
+      "label": "Her face",
+      "src": "assets/female-face.png"
+    },
+    {
+      "label": "Her full-body reference",
+      "src": "assets/female-body.png"
+    },
+    {
+      "label": "His face",
+      "src": "assets/male-face.png"
+    },
+    {
+      "label": "His full-body reference",
+      "src": "assets/male-body.png"
+    }
+  ]
+}

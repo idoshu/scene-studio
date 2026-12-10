@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "id": "orbit-study",
+  "title": "The orbit study",
+  "description": "A portable JSON scene: an animated sphere, a simple set, and three camera positions. Use this as your starting point.",
+  "duration": 6,
+  "scene": {
+    "background": "#dce5df",
+    "objects": [
+      {
+        "id": "floor",
+        "type": "box",
+        "size": [
+          10,
+          0.1,
+          10
+        ],
+        "position": [
+          0,
+          -0.1,
+          0
+        ],
+        "color": "#aebcb0"
+      },
+      {
+        "id": "plinth",
+        "type": "cylinder",
+        "size": [
+          1.2,
+          1.2,
+          0.6
+        ],
+        "position": [
+          0,
+          0.3,
+          0
+        ],
+        "color": "#8b9f91"
+      },
+      {
+        "id": "hero",
+        "type": "sphere",
+        "size": [
+          0.6
+        ],
+        "position": [
+          0,
+          1.2,
+          0
+        ],
+        "color": "#d69b63"
+      },
+      {
+        "id": "wall",
+        "type": "box",
+        "size": [
+          8,
+          4,
+          0.2
+        ],
+        "position": [
+          0,
+          1.9,
+          -3
+        ],
+        "color": "#c2cfc7"
+      }
+    ],
+    "cameras": [
+      {
+        "id": "director",
+        "label": "Director",
+        "position": [
+          4,
+          3,
+          6
+        ],
+        "target": [
+          0,
+          1,
+          0
+        ],
+        "fov": 45
+      },
+      {
+        "id": "close",
+        "label": "Close-up",
+        "position": [
+          1.8,
+          1.9,
+          3
+        ],
+        "target": [
+          0,
+          1.2,
+          0
+        ],
+        "fov": 40
+      },
+      {
+        "id": "overhead",
+        "label": "Overhead",
+        "position": [
+          0,
+          8,
+          0.01
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "fov": 45
+      }
+    ],
+    "tracks": [
+      {
+        "object": "hero",
+        "property": "position",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              -1.2,
+              1.2,
+              0
+            ]
+          },
+          {
+            "time": 3,
+            "value": [
+              1.2,
+              2,
+              0
+            ]
+          },
+          {
+            "time": 6,
+            "value": [
+              -1.2,
+              1.2,
+              0
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "media": [],
+  "references": []
+}

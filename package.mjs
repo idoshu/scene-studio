@@ -1,0 +1,18 @@
+export function sample(keys,t){if(t<=keys[0].time)return keys[0].value;for(let i=1;i<keys.length;i++){if(t<=keys[i].time){const a=keys[i-1],b=keys[i],f=(t-a.time)/(b.time-a.time);return a.value.map((v,j)=>v+(b.value[j]-v)*f);}}return keys.at(-1).value;}
+export const clipTime=(t,d,offset=0)=>Math.max(0,Math.min(d,t-offset));
+const finite=n=>typeof n==='number'&&Number.isFinite(n);
+function vec(v){return Array.isArray(v)&&v.length===3&&v.every(finite);}
+function check(ok,msg){if(!ok)throw new Error(msg);}
+export function validate(p){
+ check(p&&p.version===1,'Expected scene package version 1');check(typeof p.id==='string'&&/^[a-zA-Z0-9_-]{1,80}$/.test(p.id),'Use a simple unique project id');check(typeof p.title==='string'&&p.title.length>0,'Project title required');check(finite(p.duration)&&p.duration>0&&p.duration<=3600,'Duration must be 0–3600 seconds');
+ check(p.scene&&typeof p.scene==='object','Scene required');for(const k of ['media','references'])if(p[k]!==undefined)check(Array.isArray(p[k]),k+' must be an array');const mediaIds=new Set();for(const m of p.media||[]){check(typeof m.id==='string'&&m.id.length>0&&!mediaIds.has(m.id),'Media IDs must be unique nonempty strings');mediaIds.add(m.id);}for(const m of [...(p.media||[]),...(p.references||[])])if(m.label!==undefined)check(typeof m.label==='string','Labels must be text');
+ if(p.scene.builtin){check(p.scene.builtin==='awakening','Unknown bundled scene');}else{
+ check(Array.isArray(p.scene.objects)&&p.scene.objects.length<=2000,'Provide up to 2000 objects');const ids=new Set();
+ for(const o of p.scene.objects){check(typeof o.id==='string'&&!ids.has(o.id),'Object IDs must be unique');ids.add(o.id);check(['box','sphere','capsule','cylinder','plane','group'].includes(o.type),'Unsupported geometry');for(const k of ['position','rotation','scale'])if(o[k])check(vec(o[k]),`Invalid ${k}`);if(o.size)check(Array.isArray(o.size)&&o.size.length===({box:3,sphere:1,capsule:2,cylinder:3,plane:2,group:0}[o.type])&&o.size.every(n=>finite(n)&&n>0&&n<10000),'Invalid size');}
+ for(const o of p.scene.objects){if(o.parent){check(ids.has(o.parent),'Unknown parent');const seen=new Set([o.id]);let a=o;while(a.parent){check(!seen.has(a.parent),'Cyclic parent');seen.add(a.parent);a=p.scene.objects.find(x=>x.id===a.parent);}}}
+ check(Array.isArray(p.scene.cameras)&&p.scene.cameras.length>0,'At least one camera required');const cams=new Set();for(const c of p.scene.cameras){check(typeof c.id==='string'&&c.id.length>0&&c.id!=='orbit'&&!cams.has(c.id),'Camera IDs must be unique and not orbit');cams.add(c.id);if(c.label!==undefined)check(typeof c.label==='string','Camera labels must be text');check(vec(c.position)&&vec(c.target),'Camera position and target need three numbers');if(c.fov!==undefined)check(finite(c.fov)&&c.fov>=10&&c.fov<=120,'FOV must be 10–120');if(c.up)check(vec(c.up),'Invalid camera up');}
+ for(const tr of p.scene.tracks||[]){check(ids.has(tr.object)&&['position','rotation','scale'].includes(tr.property),'Invalid animation target');check(Array.isArray(tr.keys)&&tr.keys.length>0,'Animation keys required');let prev=-1;for(const k of tr.keys){check(finite(k.time)&&k.time>=0&&k.time>prev&&vec(k.value),'Keys must have increasing times and 3D values');prev=k.time;}}
+ }
+ for(const m of [...(p.media||[]),...(p.references||[])]){check(typeof m.src==='string'&&(/^(https:\/\/|data:(video\/(mp4|webm)|image\/(png|jpeg|webp));base64,)/.test(m.src)||/^(\.\/)?[a-zA-Z0-9_/-]+\.(mp4|webm|png|jpg|jpeg|webp)$/.test(m.src))&&!m.src.includes('..'),'Media must use HTTPS, embedded media, or safe relative asset paths');if(m.offset!==undefined)check(finite(m.offset)&&m.offset>=0,'Offset must be nonnegative');}
+ return p;
+}
