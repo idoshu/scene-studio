@@ -11,3 +11,9 @@ test('refreshes saved awakening while preserving user media and prompts',()=>{
  assert.equal(result[0].media[1].prompt,'edited');
  assert.equal(saved[1].media[0].id,'take-1');
 });
+test('adds newly published scene 2 takes to saved projects without overwriting edits',()=>{
+ const defaults=[{id:'reaching-out',media:[{id:'director',prompt:'default'},{id:'take-1',prompt:'generated'}]}];
+ const saved=[{id:'reaching-out',media:[{id:'director',prompt:'my edit'},{id:'upload'}],scene:{cameras:['saved']}}];
+ const [p]=refreshLibrary(defaults,saved);
+ assert.deepEqual(p.media.map(m=>m.id),['director','upload','take-1']);assert.equal(p.media[0].prompt,'my edit');assert.deepEqual(p.scene.cameras,['saved']);
+});

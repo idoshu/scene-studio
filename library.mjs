@@ -8,5 +8,7 @@ export function refreshLibrary(defaults,saved=[]){
   const original=defaults.find(p=>p.id==='awakening')?.media.find(m=>m.id==='original');
   if(original&&!p.media.some(m=>m.id==='original'))p.media.unshift(structuredClone(original));
  }
+ const second=projects.get('reaching-out');
+ if(second){second.media||=[];for(const m of defaults.find(p=>p.id==='reaching-out')?.media||[])if(!second.media.some(x=>x.id===m.id))second.media.push(structuredClone(m));}
  return [...projects.values()];
 }
