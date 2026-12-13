@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {refreshLibrary} from '../library.mjs';
+test('refreshes saved awakening while preserving user media and prompts',()=>{
+ const defaults=[{id:'awakening',media:[{id:'original',src:'assets/original.mp4'},{id:'take-2',prompt:'default'}]}];
+ const saved=[{id:'orbit-study'},{id:'awakening',title:'My title',media:[{id:'take-1'},{id:'take-2',prompt:'edited'},{id:'upload'}]}];
+ const result=refreshLibrary(defaults,saved);
+ assert.equal(result.length,1);
+ assert.equal(result[0].title,'My title');
+ assert.deepEqual(result[0].media.map(m=>m.id),['original','take-2','upload']);
+ assert.equal(result[0].media[1].prompt,'edited');
+ assert.equal(saved[1].media[0].id,'take-1');
+});

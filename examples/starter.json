@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "id": "orbit-study",
-  "title": "The orbit study",
+  "id": "starter-scene",
+  "title": "Starter scene",
   "description": "A portable JSON scene: an animated sphere, a simple set, and three camera positions. Use this as your starting point.",
   "duration": 6,
   "scene": {

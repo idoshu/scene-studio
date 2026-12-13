@@ -2,7 +2,7 @@
 
 Stable viewer: https://idoshu.github.io/scene-studio/
 
-Future agents: create a version 1 JSON scene package, then give it to the user to import. Do not create another viewer or publish a new site. Start from `examples/orbit-study.json`. Change its unique `id`, title, geometry, cameras, animation tracks, media, and references. New geometry is rendered by the existing viewer without any JavaScript supplied by the package.
+Future agents: create a version 1 JSON scene package, then give it to the user to import. Do not create another viewer or publish a new site. Start from `examples/starter.json`. Change its unique `id`, title, geometry, cameras, animation tracks, media, and references. New geometry is rendered by the existing viewer without any JavaScript supplied by the package.
 
 ## Portable delivery
 
