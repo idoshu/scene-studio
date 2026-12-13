@@ -76,4 +76,8 @@ Changing a camera changes only live geometry. A generated MP4 is a flat recorded
 
 This is a static GitHub Pages app. App code and bundled examples are public. Imported packages stay on the device unless the user shares an export or explicitly publishes them. No generation is invoked, no API credentials are needed, and no backend stores user imports. HTTPS URLs in a package contact their own host when loaded.
 
-The included story uses original Three.js blockout footage, generated takes and original character/location references. The original third-party episode video is deliberately excluded.
+The included story uses original Three.js blockout footage, generated takes and original character/location references. Short original source clips are included for scene comparison; the full episode is excluded.
+
+### Animated camera presets
+
+Custom cameras support optional `positionKeys` and `targetKeys`, each using the same increasing `{time,value:[x,y,z]}` keys as object tracks. Near-adjacent keys create cuts. Optional `hide` lists object IDs hidden only in that camera (useful for POV heads); switching cameras restores visibility. Scene 2 uses these features without executable package code.

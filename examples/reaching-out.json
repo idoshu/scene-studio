@@ -1,0 +1,1665 @@
+{
+  "version": 1,
+  "id": "reaching-out",
+  "title": "Scene 2 \u00b7 Reaching out",
+  "description": "She turns toward him, touches his cheek, and he wakes. Source beat 7.129\u201320.838s; close-up cut at 9.667s. Original Korean cast in cream and navy pajamas. Live cameras inspect the blockout; videos retain their recorded viewpoints.",
+  "duration": 13.708334,
+  "scene": {
+    "background": "#d9dfda",
+    "objects": [
+      {
+        "id": "floor",
+        "type": "box",
+        "position": [
+          0,
+          -0.1,
+          0
+        ],
+        "color": "#bfc4c2",
+        "size": [
+          7,
+          0.12,
+          7
+        ]
+      },
+      {
+        "id": "wall",
+        "type": "box",
+        "position": [
+          0,
+          1.65,
+          -1.65
+        ],
+        "color": "#d7dbd8",
+        "size": [
+          6,
+          3.5,
+          0.12
+        ]
+      },
+      {
+        "id": "bed",
+        "type": "box",
+        "position": [
+          0,
+          0.3,
+          0.05
+        ],
+        "color": "#969f9c",
+        "size": [
+          2.15,
+          0.38,
+          2.5
+        ]
+      },
+      {
+        "id": "mattress",
+        "type": "box",
+        "position": [
+          0,
+          0.61,
+          0.05
+        ],
+        "color": "#e6e8e2",
+        "size": [
+          2.12,
+          0.24,
+          2.45
+        ]
+      },
+      {
+        "id": "headboard",
+        "type": "box",
+        "position": [
+          0,
+          1.1,
+          -1.3
+        ],
+        "color": "#969f9c",
+        "size": [
+          2.55,
+          1.45,
+          0.15
+        ]
+      },
+      {
+        "id": "panel0",
+        "type": "box",
+        "position": [
+          -1.125,
+          1.1,
+          -1.2
+        ],
+        "color": "#a6adaa",
+        "size": [
+          0.23,
+          1.36,
+          0.05
+        ]
+      },
+      {
+        "id": "panel1",
+        "type": "box",
+        "position": [
+          -0.875,
+          1.1,
+          -1.2
+        ],
+        "color": "#a6adaa",
+        "size": [
+          0.23,
+          1.36,
+          0.05
+        ]
+      },
+      {
+        "id": "panel2",
+        "type": "box",
+        "position": [
+          -0.625,
+          1.1,
+          -1.2
+        ],
+        "color": "#a6adaa",
+        "size": [
+          0.23,
+          1.36,
+          0.05
+        ]
+      },
+      {
+        "id": "panel3",
+        "type": "box",
+        "position": [
+          -0.375,
+          1.1,
+          -1.2
+        ],
+        "color": "#a6adaa",
+        "size": [
+          0.23,
+          1.36,
+          0.05
+        ]
+      },
+      {
+        "id": "panel4",
+        "type": "box",
+        "position": [
+          -0.125,
+          1.1,
+          -1.2
+        ],
+        "color": "#a6adaa",
+        "size": [
+          0.23,
+          1.36,
+          0.05
+        ]
+      },
+      {
+        "id": "panel5",
+        "type": "box",
+        "position": [
+          0.125,
+          1.1,
+          -1.2
+        ],
+        "color": "#a6adaa",
+        "size": [
+          0.23,
+          1.36,
+          0.05
+        ]
+      },
+      {
+        "id": "panel6",
+        "type": "box",
+        "position": [
+          0.375,
+          1.1,
+          -1.2
+        ],
+        "color": "#a6adaa",
+        "size": [
+          0.23,
+          1.36,
+          0.05
+        ]
+      },
+      {
+        "id": "panel7",
+        "type": "box",
+        "position": [
+          0.625,
+          1.1,
+          -1.2
+        ],
+        "color": "#a6adaa",
+        "size": [
+          0.23,
+          1.36,
+          0.05
+        ]
+      },
+      {
+        "id": "panel8",
+        "type": "box",
+        "position": [
+          0.875,
+          1.1,
+          -1.2
+        ],
+        "color": "#a6adaa",
+        "size": [
+          0.23,
+          1.36,
+          0.05
+        ]
+      },
+      {
+        "id": "panel9",
+        "type": "box",
+        "position": [
+          1.125,
+          1.1,
+          -1.2
+        ],
+        "color": "#a6adaa",
+        "size": [
+          0.23,
+          1.36,
+          0.05
+        ]
+      },
+      {
+        "id": "pillow0",
+        "type": "box",
+        "position": [
+          -0.46,
+          0.83,
+          -0.8
+        ],
+        "color": "#f0f1eb",
+        "size": [
+          0.72,
+          0.13,
+          0.54
+        ]
+      },
+      {
+        "id": "table0",
+        "type": "box",
+        "position": [
+          -1.65,
+          0.3,
+          -0.8
+        ],
+        "color": "#abb4ae",
+        "size": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      {
+        "id": "lampstem0",
+        "type": "cylinder",
+        "position": [
+          -1.65,
+          0.83,
+          -0.95
+        ],
+        "color": "#9a9588",
+        "size": [
+          0.035,
+          0.035,
+          0.5
+        ]
+      },
+      {
+        "id": "lampshade0",
+        "type": "cylinder",
+        "position": [
+          -1.65,
+          1.17,
+          -0.95
+        ],
+        "color": "#e5dfcd",
+        "size": [
+          0.18,
+          0.23,
+          0.3
+        ]
+      },
+      {
+        "id": "pillow1",
+        "type": "box",
+        "position": [
+          0.46,
+          0.83,
+          -0.8
+        ],
+        "color": "#f0f1eb",
+        "size": [
+          0.72,
+          0.13,
+          0.54
+        ]
+      },
+      {
+        "id": "table1",
+        "type": "box",
+        "position": [
+          1.65,
+          0.3,
+          -0.8
+        ],
+        "color": "#abb4ae",
+        "size": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      {
+        "id": "lampstem1",
+        "type": "cylinder",
+        "position": [
+          1.65,
+          0.83,
+          -0.95
+        ],
+        "color": "#9a9588",
+        "size": [
+          0.035,
+          0.035,
+          0.5
+        ]
+      },
+      {
+        "id": "lampshade1",
+        "type": "cylinder",
+        "position": [
+          1.65,
+          1.17,
+          -0.95
+        ],
+        "color": "#e5dfcd",
+        "size": [
+          0.18,
+          0.23,
+          0.3
+        ]
+      },
+      {
+        "id": "duvet",
+        "type": "box",
+        "position": [
+          0,
+          0.91,
+          0.55
+        ],
+        "color": "#e7e8e2",
+        "size": [
+          1.96,
+          0.15,
+          1.45
+        ]
+      },
+      {
+        "id": "woman-torso",
+        "type": "capsule",
+        "position": [
+          0.46,
+          0.93,
+          -0.23
+        ],
+        "color": "#c99678",
+        "size": [
+          0.18,
+          0.38
+        ],
+        "rotation": [
+          1.5707963267948966,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "woman-head",
+        "type": "group",
+        "position": [
+          0.46,
+          1.07,
+          -0.8
+        ],
+        "color": "#c99678"
+      },
+      {
+        "id": "woman-face",
+        "type": "sphere",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "color": "#c99678",
+        "size": [
+          0.155
+        ],
+        "parent": "woman-head",
+        "scale": [
+          0.85,
+          1,
+          1.18
+        ]
+      },
+      {
+        "id": "woman-nose",
+        "type": "sphere",
+        "position": [
+          0,
+          0.145,
+          -0.03
+        ],
+        "color": "#c99678",
+        "size": [
+          0.033
+        ],
+        "parent": "woman-head",
+        "scale": [
+          0.65,
+          1,
+          1
+        ]
+      },
+      {
+        "id": "woman-eye-1",
+        "type": "sphere",
+        "position": [
+          -0.055,
+          0.14,
+          -0.075
+        ],
+        "color": "#384548",
+        "size": [
+          0.012
+        ],
+        "parent": "woman-head",
+        "scale": [
+          1,
+          0.3,
+          0.3
+        ]
+      },
+      {
+        "id": "woman-eye1",
+        "type": "sphere",
+        "position": [
+          0.055,
+          0.14,
+          -0.075
+        ],
+        "color": "#384548",
+        "size": [
+          0.012
+        ],
+        "parent": "woman-head",
+        "scale": [
+          1,
+          0.3,
+          0.3
+        ]
+      },
+      {
+        "id": "woman-rest-arm",
+        "type": "capsule",
+        "position": [
+          0.71,
+          0.99,
+          -0.16
+        ],
+        "color": "#c99678",
+        "size": [
+          0.06,
+          0.4
+        ],
+        "rotation": [
+          1.5707963267948966,
+          0,
+          0.1
+        ]
+      },
+      {
+        "id": "man-torso",
+        "type": "capsule",
+        "position": [
+          -0.46,
+          0.93,
+          -0.23
+        ],
+        "color": "#718d9d",
+        "size": [
+          0.18,
+          0.38
+        ],
+        "rotation": [
+          1.5707963267948966,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "man-head",
+        "type": "group",
+        "position": [
+          -0.46,
+          1.07,
+          -0.8
+        ],
+        "color": "#718d9d"
+      },
+      {
+        "id": "man-face",
+        "type": "sphere",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "color": "#718d9d",
+        "size": [
+          0.155
+        ],
+        "parent": "man-head",
+        "scale": [
+          0.85,
+          1,
+          1.18
+        ]
+      },
+      {
+        "id": "man-nose",
+        "type": "sphere",
+        "position": [
+          0,
+          0.145,
+          -0.03
+        ],
+        "color": "#718d9d",
+        "size": [
+          0.033
+        ],
+        "parent": "man-head",
+        "scale": [
+          0.65,
+          1,
+          1
+        ]
+      },
+      {
+        "id": "man-eye-1",
+        "type": "sphere",
+        "position": [
+          -0.055,
+          0.14,
+          -0.075
+        ],
+        "color": "#384548",
+        "size": [
+          0.012
+        ],
+        "parent": "man-head",
+        "scale": [
+          1,
+          0.3,
+          0.3
+        ]
+      },
+      {
+        "id": "man-eye1",
+        "type": "sphere",
+        "position": [
+          0.055,
+          0.14,
+          -0.075
+        ],
+        "color": "#384548",
+        "size": [
+          0.012
+        ],
+        "parent": "man-head",
+        "scale": [
+          1,
+          0.3,
+          0.3
+        ]
+      },
+      {
+        "id": "man-rest-arm",
+        "type": "capsule",
+        "position": [
+          -0.71,
+          0.99,
+          -0.16
+        ],
+        "color": "#718d9d",
+        "size": [
+          0.06,
+          0.4
+        ],
+        "rotation": [
+          1.5707963267948966,
+          0,
+          0.1
+        ]
+      },
+      {
+        "id": "woman-reach-0",
+        "type": "cylinder",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "color": "#c99678",
+        "size": [
+          0.045,
+          0.045,
+          1
+        ]
+      },
+      {
+        "id": "woman-reach-1",
+        "type": "cylinder",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "color": "#c99678",
+        "size": [
+          0.045,
+          0.045,
+          1
+        ]
+      },
+      {
+        "id": "woman-reach-hand",
+        "type": "sphere",
+        "position": [
+          0.02,
+          1.06,
+          -0.38
+        ],
+        "color": "#c99678",
+        "size": [
+          0.065
+        ],
+        "scale": [
+          1,
+          0.55,
+          1.3
+        ]
+      },
+      {
+        "id": "man-response-0",
+        "type": "cylinder",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "color": "#718d9d",
+        "size": [
+          0.045,
+          0.045,
+          1
+        ]
+      },
+      {
+        "id": "man-response-1",
+        "type": "cylinder",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "color": "#718d9d",
+        "size": [
+          0.045,
+          0.045,
+          1
+        ]
+      },
+      {
+        "id": "man-response-hand",
+        "type": "sphere",
+        "position": [
+          -0.28,
+          1.08,
+          -0.32
+        ],
+        "color": "#718d9d",
+        "size": [
+          0.065
+        ],
+        "scale": [
+          1,
+          0.55,
+          1.3
+        ]
+      }
+    ],
+    "cameras": [
+      {
+        "id": "director",
+        "label": "Director",
+        "position": [
+          -2.65,
+          2.2,
+          0.85
+        ],
+        "target": [
+          0,
+          1,
+          -0.58
+        ],
+        "fov": 43,
+        "positionKeys": [
+          {
+            "time": 0,
+            "value": [
+              -2.65,
+              2.2,
+              0.85
+            ]
+          },
+          {
+            "time": 9.6666,
+            "value": [
+              -2.65,
+              2.2,
+              0.85
+            ]
+          },
+          {
+            "time": 9.666667,
+            "value": [
+              -1.65,
+              1.85,
+              -0.05
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              -1.65,
+              1.85,
+              -0.05
+            ]
+          }
+        ],
+        "targetKeys": [
+          {
+            "time": 0,
+            "value": [
+              0,
+              1,
+              -0.58
+            ]
+          },
+          {
+            "time": 9.6666,
+            "value": [
+              0,
+              1,
+              -0.58
+            ]
+          },
+          {
+            "time": 9.666667,
+            "value": [
+              -0.39,
+              1.07,
+              -0.75
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              -0.39,
+              1.07,
+              -0.75
+            ]
+          }
+        ]
+      },
+      {
+        "id": "her",
+        "label": "Her POV",
+        "position": [
+          0.43,
+          1.19,
+          -0.8
+        ],
+        "target": [
+          -0.46,
+          1.1,
+          -0.8
+        ],
+        "fov": 72,
+        "hide": [
+          "woman-head"
+        ]
+      },
+      {
+        "id": "his",
+        "label": "His POV",
+        "position": [
+          -0.43,
+          1.19,
+          -0.8
+        ],
+        "target": [
+          0.46,
+          1.1,
+          -0.8
+        ],
+        "fov": 72,
+        "hide": [
+          "man-head"
+        ]
+      },
+      {
+        "id": "wide",
+        "label": "Bedside wide",
+        "position": [
+          -3.3,
+          2.8,
+          2.1
+        ],
+        "target": [
+          0,
+          0.85,
+          -0.05
+        ],
+        "fov": 58
+      },
+      {
+        "id": "overhead",
+        "label": "Overhead",
+        "position": [
+          0,
+          5.2,
+          0.05
+        ],
+        "target": [
+          0,
+          0.6,
+          0.05
+        ],
+        "up": [
+          0,
+          0,
+          -1
+        ],
+        "fov": 58
+      }
+    ],
+    "tracks": [
+      {
+        "object": "woman-head",
+        "property": "rotation",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 2,
+            "value": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 4,
+            "value": [
+              0,
+              -0.12,
+              0.52
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              0,
+              -0.12,
+              0.52
+            ]
+          }
+        ]
+      },
+      {
+        "object": "man-head",
+        "property": "rotation",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 9,
+            "value": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 11,
+            "value": [
+              0,
+              0.08,
+              -0.25
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              0,
+              0.08,
+              -0.38
+            ]
+          }
+        ]
+      },
+      {
+        "object": "man-eye-1",
+        "property": "scale",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              1,
+              0.15,
+              0.15
+            ]
+          },
+          {
+            "time": 10,
+            "value": [
+              1,
+              0.15,
+              0.15
+            ]
+          },
+          {
+            "time": 11.5,
+            "value": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "object": "man-eye1",
+        "property": "scale",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              1,
+              0.15,
+              0.15
+            ]
+          },
+          {
+            "time": 10,
+            "value": [
+              1,
+              0.15,
+              0.15
+            ]
+          },
+          {
+            "time": 11.5,
+            "value": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "object": "woman-reach-0",
+        "property": "position",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              0.20500000000000002,
+              1.01,
+              -0.325
+            ]
+          },
+          {
+            "time": 2.5,
+            "value": [
+              0.20500000000000002,
+              1.01,
+              -0.325
+            ]
+          },
+          {
+            "time": 4.5,
+            "value": [
+              0.14,
+              1.08,
+              -0.425
+            ]
+          },
+          {
+            "time": 6.5,
+            "value": [
+              0.12000000000000001,
+              1.08,
+              -0.46499999999999997
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              0.12000000000000001,
+              1.08,
+              -0.46499999999999997
+            ]
+          }
+        ]
+      },
+      {
+        "object": "woman-reach-0",
+        "property": "rotation",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              1.4424730991091017,
+              0,
+              0.33838531065953975
+            ]
+          },
+          {
+            "time": 2.5,
+            "value": [
+              1.4424730991091017,
+              0,
+              0.33838531065953975
+            ]
+          },
+          {
+            "time": 4.5,
+            "value": [
+              0.5485494024505282,
+              0,
+              0.8497282889692189
+            ]
+          },
+          {
+            "time": 6.5,
+            "value": [
+              0.16514867741462674,
+              0,
+              0.9932097191700786
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              0.16514867741462674,
+              0,
+              0.9932097191700786
+            ]
+          }
+        ]
+      },
+      {
+        "object": "woman-reach-0",
+        "property": "scale",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              1,
+              0.33136083051561777,
+              1
+            ]
+          },
+          {
+            "time": 2.5,
+            "value": [
+              1,
+              0.33136083051561777,
+              1
+            ]
+          },
+          {
+            "time": 4.5,
+            "value": [
+              1,
+              0.3195309061734091,
+              1
+            ]
+          },
+          {
+            "time": 6.5,
+            "value": [
+              1,
+              0.334215499341368,
+              1
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              1,
+              0.334215499341368,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "object": "woman-reach-1",
+        "property": "position",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              0.08499999999999999,
+              1.045,
+              -0.275
+            ]
+          },
+          {
+            "time": 2.5,
+            "value": [
+              0.08499999999999999,
+              1.045,
+              -0.275
+            ]
+          },
+          {
+            "time": 4.5,
+            "value": [
+              -0.07,
+              1.205,
+              -0.51
+            ]
+          },
+          {
+            "time": 6.5,
+            "value": [
+              -0.18000000000000002,
+              1.1549999999999998,
+              -0.585
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              -0.18000000000000002,
+              1.1549999999999998,
+              -0.585
+            ]
+          }
+        ]
+      },
+      {
+        "object": "woman-reach-1",
+        "property": "rotation",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              -1.4288992721907325,
+              0,
+              0.5497969536770458
+            ]
+          },
+          {
+            "time": 2.5,
+            "value": [
+              -1.4288992721907325,
+              0,
+              0.5497969536770458
+            ]
+          },
+          {
+            "time": 4.5,
+            "value": [
+              -1.3258176636680323,
+              0,
+              0.5576373251439055
+            ]
+          },
+          {
+            "time": 6.5,
+            "value": [
+              -1.6814535479687924,
+              0,
+              0.8669165995358703
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              -1.6814535479687924,
+              0,
+              0.8669165995358703
+            ]
+          }
+        ]
+      },
+      {
+        "object": "woman-reach-1",
+        "property": "scale",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              1,
+              0.24879710609249456,
+              1
+            ]
+          },
+          {
+            "time": 2.5,
+            "value": [
+              1,
+              0.24879710609249456,
+              1
+            ]
+          },
+          {
+            "time": 4.5,
+            "value": [
+              1,
+              0.340147027033899,
+              1
+            ]
+          },
+          {
+            "time": 6.5,
+            "value": [
+              1,
+              0.4197618372363071,
+              1
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              1,
+              0.4197618372363071,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "object": "woman-reach-hand",
+        "property": "position",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              0.02,
+              1.06,
+              -0.38
+            ]
+          },
+          {
+            "time": 2.5,
+            "value": [
+              0.02,
+              1.06,
+              -0.38
+            ]
+          },
+          {
+            "time": 4.5,
+            "value": [
+              -0.16,
+              1.24,
+              -0.65
+            ]
+          },
+          {
+            "time": 6.5,
+            "value": [
+              -0.34,
+              1.14,
+              -0.72
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              -0.34,
+              1.14,
+              -0.72
+            ]
+          }
+        ]
+      },
+      {
+        "object": "man-response-0",
+        "property": "position",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              -0.175,
+              1.0150000000000001,
+              -0.32
+            ]
+          },
+          {
+            "time": 8,
+            "value": [
+              -0.175,
+              1.0150000000000001,
+              -0.32
+            ]
+          },
+          {
+            "time": 10.5,
+            "value": [
+              -0.175,
+              1.06,
+              -0.44
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              -0.175,
+              1.06,
+              -0.44
+            ]
+          }
+        ]
+      },
+      {
+        "object": "man-response-0",
+        "property": "rotation",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              1.3940874707248598,
+              0,
+              -0.36902282199060144
+            ]
+          },
+          {
+            "time": 8,
+            "value": [
+              1.3940874707248598,
+              0,
+              -0.36902282199060144
+            ]
+          },
+          {
+            "time": 10.5,
+            "value": [
+              0.2782996590051118,
+              0,
+              -0.6470010680601386
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              0.2782996590051118,
+              0,
+              -0.6470010680601386
+            ]
+          }
+        ]
+      },
+      {
+        "object": "man-response-0",
+        "property": "scale",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              1,
+              0.30495901363953815,
+              1
+            ]
+          },
+          {
+            "time": 8,
+            "value": [
+              1,
+              0.30495901363953815,
+              1
+            ]
+          },
+          {
+            "time": 10.5,
+            "value": [
+              1,
+              0.18248287590894655,
+              1
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              1,
+              0.18248287590894655,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "object": "man-response-1",
+        "property": "position",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              -0.2,
+              1.06,
+              -0.25
+            ]
+          },
+          {
+            "time": 8,
+            "value": [
+              -0.2,
+              1.06,
+              -0.25
+            ]
+          },
+          {
+            "time": 10.5,
+            "value": [
+              -0.21,
+              1.16,
+              -0.54
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              -0.21,
+              1.16,
+              -0.54
+            ]
+          }
+        ]
+      },
+      {
+        "object": "man-response-1",
+        "property": "rotation",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              -1.2924966677897851,
+              0,
+              0.8324762404293331
+            ]
+          },
+          {
+            "time": 8,
+            "value": [
+              -1.2924966677897851,
+              0,
+              0.8324762404293331
+            ]
+          },
+          {
+            "time": 10.5,
+            "value": [
+              -1.3258176636680323,
+              0,
+              0.6290148024266757
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              -1.3258176636680323,
+              0,
+              0.6290148024266757
+            ]
+          }
+        ]
+      },
+      {
+        "object": "man-response-1",
+        "property": "scale",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              1,
+              0.2163330765278394,
+              1
+            ]
+          },
+          {
+            "time": 8,
+            "value": [
+              1,
+              0.2163330765278394,
+              1
+            ]
+          },
+          {
+            "time": 10.5,
+            "value": [
+              1,
+              0.3059411708155671,
+              1
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              1,
+              0.3059411708155671,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "object": "man-response-hand",
+        "property": "position",
+        "keys": [
+          {
+            "time": 0,
+            "value": [
+              -0.28,
+              1.08,
+              -0.32
+            ]
+          },
+          {
+            "time": 8,
+            "value": [
+              -0.28,
+              1.08,
+              -0.32
+            ]
+          },
+          {
+            "time": 10.5,
+            "value": [
+              -0.3,
+              1.19,
+              -0.66
+            ]
+          },
+          {
+            "time": 13.708,
+            "value": [
+              -0.3,
+              1.19,
+              -0.66
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "media": [
+    {
+      "id": "original",
+      "label": "Original",
+      "src": "assets/scene-2-original.mp4",
+      "role": "reference"
+    },
+    {
+      "id": "director",
+      "label": "Director",
+      "src": "assets/scene-2-director.mp4",
+      "role": "director",
+      "settings": {
+        "renderer": "Three.js",
+        "fps": 24,
+        "width": 720,
+        "height": 1280,
+        "frames": 330,
+        "sourceDuration": 13.708334,
+        "encodedDuration": 13.75,
+        "endHoldSeconds": 0.041666
+      },
+      "prompt": "A natural live-action morning scene with an adult Korean couple resting together in their bedroom. She reaches to his cheek and he wakes, gently holding her hand.\n\n@Video1 provides the general composition and framing for this new live-action scene.\n\nCHARACTER 1\n@Image1 and @Image3 depict the adult female lead. Use them for her identity and proportions. She wears cream cotton pajamas. Her short dark bob is slightly tousled. Reclining beside him, she turns toward him with a soft, curious expression, rolls her shoulder closer and reaches her near hand gently to his cheek and jaw. Her fingers rest naturally against his face.\n\nCHARACTER 2\n@Image2 and @Image4 depict her adult boyfriend. Use them for his identity and proportions. He wears navy cotton pajamas. His wavy black hair is slightly tousled. He rests against the pillow with his eyes closed, then stirs, brings his hand to hers near his chin and opens his eyes toward her. Their hand contact continues through the closer framing.\n\nBEDROOM\nThe bedroom, bed and furnishings from @Image5. The couple rests beneath a loosely draped duvet in the same bed positions throughout. Soft morning window light, natural skin and fabric textures, quiet affectionate expressions. Clean cinematic imagery with the scene filling the portrait frame. Silent video.\n"
+    }
+  ],
+  "references": [
+    {
+      "label": "House exterior",
+      "src": "assets/house.png"
+    },
+    {
+      "label": "Bedroom & bed",
+      "src": "assets/bedroom.png"
+    },
+    {
+      "label": "Her face",
+      "src": "assets/female-face.png"
+    },
+    {
+      "label": "Her full-body reference",
+      "src": "assets/female-body.png"
+    },
+    {
+      "label": "His face",
+      "src": "assets/male-face.png"
+    },
+    {
+      "label": "His full-body reference",
+      "src": "assets/male-body.png"
+    }
+  ]
+}

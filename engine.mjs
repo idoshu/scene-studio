@@ -3,7 +3,7 @@ import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {makeExterior,makeBedroom} from './world.mjs';
 import {stateAt} from './timeline.mjs';
 import {viewCamera,VIEW_LABELS} from './views.mjs';
-import {sample} from './package.mjs';
+import {sample,cameraAt} from './package.mjs';
 export class Engine{
  constructor(canvas){this.renderer=new T.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true});this.renderer.setPixelRatio(Math.min(devicePixelRatio,2));this.renderer.shadowMap.enabled=true;this.renderer.toneMapping=T.ACESFilmicToneMapping;this.camera=new T.PerspectiveCamera(45,1,.03,2000);this.controls=new OrbitControls(this.camera,canvas);this.controls.enableDamping=true;this.scene=null;this.offset=0;new ResizeObserver(()=>this.resize()).observe(canvas.parentElement);}
  resize(){const r=this.renderer.domElement.parentElement.getBoundingClientRect();if(!r.width||!r.height)return;this.renderer.setSize(r.width,r.height,false);this.camera.aspect=r.width/r.height;this.camera.updateProjectionMatrix();}
@@ -16,7 +16,7 @@ export class Engine{
  this.mode=this.cameras[0].id;this.apply(0,true);this.resize();}
  setMode(mode,t){this.mode=mode;this.apply(t,true);}
  apply(t,force=false){let c;if(this.p.scene.builtin){const state=stateAt(t);this.room.update(state);c=viewCamera(this.mode,state,this.room);this.scene=state.shot==='exterior'?this.exterior.scene:this.room.scene;force||=this.lastShot!==state.shot;this.lastShot=state.shot;this.room.woman.headPivot.visible=c.hiddenHead!=='woman';this.room.man.headPivot.visible=c.hiddenHead!=='man';}
- else{for(const tr of this.p.scene.tracks||[])this.nodes.get(tr.object)[tr.property].fromArray(sample(tr.keys,Math.min(t,this.p.duration)));c=this.cameras.find(x=>x.id===this.mode)||this.cameras[0];this.scene=this.scenes[0];}
+ else{for(const tr of this.p.scene.tracks||[])this.nodes.get(tr.object)[tr.property].fromArray(sample(tr.keys,Math.min(t,this.p.duration)));c=cameraAt(this.cameras.find(x=>x.id===this.mode)||this.cameras[0],Math.min(t,this.p.duration));for(const [id,node] of this.nodes)node.visible=!(this.mode!=='orbit'&&c.hide?.includes(id));this.scene=this.scenes[0];}
  this.controls.enabled=this.mode==='orbit';if(!this.controls.enabled||force){this.camera.position.fromArray(c.position);this.camera.up.fromArray(c.up||[0,1,0]);this.controls.target.fromArray(c.target);this.camera.lookAt(...c.target);}this.camera.fov=Math.max(10,Math.min(120,(c.fov||45)+this.offset));this.camera.updateProjectionMatrix();if(this.controls.enabled)this.controls.update();this.renderer.render(this.scene,this.camera);}
  snapshot(t){return {version:1,project:this.p.id,time:t,view:this.mode,position:this.camera.position.toArray(),target:this.controls.target.toArray(),quaternion:this.camera.quaternion.toArray(),fov:this.camera.fov,aspect:this.camera.aspect,units:'metres'};}
 }
