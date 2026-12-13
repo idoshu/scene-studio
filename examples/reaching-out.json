@@ -1634,6 +1634,50 @@
         "endHoldSeconds": 0.041666
       },
       "prompt": "A natural live-action morning scene with an adult Korean couple resting together in their bedroom. She reaches to his cheek and he wakes, gently holding her hand.\n\n@Video1 provides the general composition and framing for this new live-action scene.\n\nCHARACTER 1\n@Image1 and @Image3 depict the adult female lead. Use them for her identity and proportions. She wears cream cotton pajamas. Her short dark bob is slightly tousled. Reclining beside him, she turns toward him with a soft, curious expression, rolls her shoulder closer and reaches her near hand gently to his cheek and jaw. Her fingers rest naturally against his face.\n\nCHARACTER 2\n@Image2 and @Image4 depict her adult boyfriend. Use them for his identity and proportions. He wears navy cotton pajamas. His wavy black hair is slightly tousled. He rests against the pillow with his eyes closed, then stirs, brings his hand to hers near his chin and opens his eyes toward her. Their hand contact continues through the closer framing.\n\nBEDROOM\nThe bedroom, bed and furnishings from @Image5. The couple rests beneath a loosely draped duvet in the same bed positions throughout. Soft morning window light, natural skin and fabric textures, quiet affectionate expressions. Clean cinematic imagery with the scene filling the portrait frame. Silent video.\n"
+    },
+    {
+      "id": "take-1",
+      "label": "Take 1 \u00b7 Reaching out",
+      "src": "assets/scene-2-take-1.mp4",
+      "role": "generated",
+      "offset": 0,
+      "prompt": "A natural live-action morning scene with an adult Korean couple resting together in their bedroom. She reaches to his cheek and he wakes, gently holding her hand.\n\n@Video1 provides the general composition and framing for this new live-action scene.\n\nCHARACTER 1\n@Image1 and @Image3 depict the adult female lead. Use them for her identity and proportions. She wears cream cotton pajamas. Her short dark bob is slightly tousled. Reclining beside him, she turns toward him with a soft, curious expression, rolls her shoulder closer and reaches her near hand gently to his cheek and jaw. Her fingers rest naturally against his face.\n\nCHARACTER 2\n@Image2 and @Image4 depict her adult boyfriend. Use them for his identity and proportions. He wears navy cotton pajamas. His wavy black hair is slightly tousled. He rests against the pillow with his eyes closed, then stirs, brings his hand to hers near his chin and opens his eyes toward her. Their hand contact continues through the closer framing.\n\nBEDROOM\nThe bedroom, bed and furnishings from @Image5. The couple rests beneath a loosely draped duvet in the same bed positions throughout. Soft morning window light, natural skin and fabric textures, quiet affectionate expressions. Clean cinematic imagery with the scene filling the portrait frame. Silent video.\n",
+      "settings": {
+        "taskType": "videoInference",
+        "taskUUID": "d6042055-3e25-4839-96f5-0cbe921f1d3e",
+        "model": "bytedance:seedance@2.5",
+        "width": 720,
+        "height": 1280,
+        "duration": 14,
+        "deliveryMethod": "async",
+        "includeCost": true,
+        "settings": {
+          "audio": false
+        },
+        "safety": {
+          "checkContent": true,
+          "mode": "fast"
+        },
+        "referenceMapping": {
+          "Image1": "female-face.png",
+          "Image2": "male-face.png",
+          "Image3": "female-body.png",
+          "Image4": "male-body.png",
+          "Image5": "bedroom.png",
+          "Video1": "scene-2-director.mp4"
+        },
+        "sourceBeat": {
+          "start": 7.129333,
+          "end": 20.837667,
+          "cameraCutLocal": 9.666667
+        },
+        "status": "success",
+        "documentation": "https://runware.ai/docs/models/bytedance-seedance-2-5",
+        "videoUUID": "937cf601-3ab1-4287-ad52-59b06b36e677",
+        "cost": 3.9999168,
+        "seed": 725913478,
+        "observed_seconds_to_download": 830.5
+      }
     }
   ],
   "references": [
